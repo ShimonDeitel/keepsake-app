@@ -1,0 +1,29 @@
+{
+  "identifier" : "keepsake",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "keepsake_pro_unlock",
+      "localizations" : [
+        {
+          "description" : "Unlocks unlimited people and gift ideas in your vault",
+          "displayName" : "Keepsake Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "keepsake_pro_unlock",
+      "referenceName" : "Keepsake Pro Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_askToBuyEnabled" : false
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
